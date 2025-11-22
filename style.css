@@ -1,0 +1,26 @@
+body{
+    background: linear-gradient(to right,rgb(24, 29, 31),#221a1a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+    flex-direction: column;
+}
+.heart::before, .heart::after, .heart{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    transform: rotate(45deg);
+    content: "";
+}
+.heart::after,.heart::before{
+    position: absolute;
+    border-radius: 50%;
+}
+
+.heart::before{
+    margin: -50px 0 0 0 ;
+}
+.heart::after{
+    margin: 0 0 0 -50px;
+}
